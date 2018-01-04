@@ -3,7 +3,7 @@ Cahier d'avancement de projet
 
 
 
-16/11 - 29/11 : Recherche de projet de visualisation basée sur des données de transport, avec les contraintes suivantes : L'idée doit etre intéressante, réalisable et basée sur des données existentes et récupérables. En effectuant des recherches nous avons trouvé l'API _Distance Matrix_ de Google, qui met à disposition le temps de trajet entre n'importe quel paire de points du globe. 
+**16/11 - 29/11** : Recherche de projet de visualisation basée sur des données de transport, avec les contraintes suivantes : L'idée doit etre intéressante, réalisable et basée sur des données existentes et récupérables. En effectuant des recherches nous avons trouvé l'API _Distance Matrix_ de Google, qui met à disposition le temps de trajet entre n'importe quel paire de points du globe. 
 
 
 La donnée que l'on considère est entièrement issue de l'API _Distance Matrix_ de Google. Cette donnée est en principe illimitée, mais dans les fait se récupère par requetes URL avec les bornes maximales de de 100 temps de trajets différents par requete, et  2500 temps de trajets différents par tranche de 24h.
@@ -15,5 +15,12 @@ Nous avons réfléchi à plusieurs solutions de visualisation, mais il nous est 
 
 
 
+
+Nous avons enfin écrit une première version d'article pour motiver ce travail et fournir des références sur des travaux antérieurs s'en approchant. Nous avons eu la surprise de trouver une visualisation tres similaire à celle pensée ici, mais datant d'il y a 130 ans.
+
+
+**1/12 - 15/12** : En discutant avec les professeurs nous avons fini par développer, pour des raisons de faisabilité, une version simplifiée de la visualisation. Une telle version même simplifiée nécessitant quand même beaucoup de travail, elle est par la suite devenue notre projet principal. Cette version est la suivante: On affiche une carte de france métropolotaine avec un découpage par département au moyen d'un fichier _Departements.geojson_ trouvable sur https://github.com/gregoiredavid/france-geojson, et un clic sur un des départements donne une coloration de cette carte, où la couleur de chaque département est déperminée par le temps de trajet entre sa capitale et la capitale du département sélectionné (par capitale on entend ici la ville la plus peuplée).
+
+En nous basant sur les données json (réparties sur 9 fichiers) des temps de trajet entre les 30 plus grandes villes de France, nous avons développé un script D3 préliminaire de cette carte de France
 
 
