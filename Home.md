@@ -13,10 +13,12 @@ Nous avons donc dans un premier temps récupéré une liste _Villes.csv_ des plu
 Nous avons réfléchi à plusieurs solutions de visualisation, mais il nous est apparu rapidement que le meilleur moyen de visualiser ces données, ce de manière interactive, et de confronter ces temps de trajets avec les distances effectives, était de présenter une carte du territoire. L'interraction que nous avons dans un premier temps retenue est la suivante: en cliquant sur une ville de notre choix (mais présentre dans la liste _Villes.csv_), la carte se colore en fonction du temps de trajet partant de la ville sélectionnée, du plus clair au plus foncé au fur et à mesure que l'on s'éloigne de cette ville.
 
 
-
-
-
 Nous avons enfin écrit une première version d'article pour motiver ce travail et fournir des références sur des travaux antérieurs s'en approchant. Nous avons eu la surprise de trouver une visualisation tres similaire à celle pensée ici, mais datant d'il y a 130 ans.
+
+
+Notre rendu préliminaire à la fin de cette étape:
+
+
 
 
 **1/12 - 15/12** : En discutant avec les professeurs nous avons fini par développer, pour des raisons de faisabilité, une version simplifiée de la visualisation. Une telle version même simplifiée nécessitant quand même beaucoup de travail, elle est par la suite devenue notre projet principal. Cette version est la suivante: On affiche une carte de france métropolotaine avec un découpage par département au moyen d'un fichier _Departements.geojson_ trouvable sur https://github.com/gregoiredavid/france-geojson, et un clic sur un des départements donne une coloration de cette carte, où la couleur de chaque département est déperminée par le temps de trajet entre sa capitale et la capitale du département sélectionné (par capitale on entend ici la ville la plus peuplée).
