@@ -36,7 +36,13 @@ A la fin de cette étape nous obtenons une visualisation de la forme :
 
 [[https://github.com/LesMatheuxVisualisent/DataVizProjet/blob/master/ImageProjet15_12.png]]
 
-**16/12 - 31/12** : Dans la version actuelle la fouille des fichiers json est faite par D3, et nécessite donc l'accès aux 9 fichiers json contenants la donnée et effecture une boucle pour chacun des fichiers. On a besoin d'environ 100 tels fichiers, et un tel fonctionnement n'est alors pas maintenable. Il a donc fallu fabriquer un unique fichier json qui contienne ces données et qui soit facilement remplissable par les données manquantes. On a fait ceci au moyen d'un script Python https://github.com/LesMatheuxVisualisent/DataVizProjet/blob/master/CreationDonneesCompletes_3.py 
+**16/12 - 31/12** : Dans la version actuelle la fouille des fichiers json est faite par D3, et nécessite donc l'accès aux 9 fichiers json contenants la donnée et effecture une boucle pour chacun des fichiers. On a besoin d'environ 100 tels fichiers, et un tel fonctionnement n'est alors pas maintenable. Il a donc fallu fabriquer un unique fichier json qui contienne ces données et qui soit facilement remplissable par les données manquantes. On a fait ceci au moyen d'un script Python https://github.com/LesMatheuxVisualisent/DataVizProjet/blob/master/CreationDonneesCompletes_3.py . 
+
+Le probleme que nous avons rencontré est que notre liste des plus grandes villes de France ne balaye pas l'ensembles de villes-capitales de chaque département. Il a donc été nécessaire de changer de fichier de référence par 
+
+
+
+Au fur et à mesure que la donnée est récupérée, nous remplissons notre fichier json au moyen du script Python https://github.com/LesMatheuxVisualisent/DataVizProjet/blob/master/RemplissageDonnees.py.
 
 
 **01/01 - 08/01** : Nous nous sommes concentré sur l'élaboration de la vue synthétique qui vient compléter la vue interactive de la visualisation. Il a d'abord fallu rééditer le ficher de données json en incluant, pour chaque département, la moyenne des temps de trajet en partant de chacun des autres département, ce qui fut fait avec un petit script Python https://github.com/LesMatheuxVisualisent/DataVizProjet/blob/master/AjoutMoyennes.py , auinsi qu'un autre script permettant d'afficher ces temps moyens dans un format lisible par un humain https://github.com/LesMatheuxVisualisent/DataVizProjet/blob/master/AjoutMoyennesHeuresMinutes.py . 
