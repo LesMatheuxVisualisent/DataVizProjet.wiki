@@ -19,7 +19,7 @@ Nous avons enfin écrit une première version d'article pour motiver ce travail 
 Notre rendu préliminaire à la fin de cette étape: 
 
 
-
+[[https://github.com/LesMatheuxVisualisent/DataVizProjet/blob/master/DessinsDataViz.pdf]]
 
 
 **1/12 - 15/12** : En discutant avec les professeurs nous avons fini par développer, pour des raisons de faisabilité, une version simplifiée de la visualisation. Une telle version même simplifiée nécessitant quand même beaucoup de travail, elle est par la suite devenue notre projet principal. Cette version est la suivante: On affiche une carte de france métropolotaine avec un découpage par département au moyen d'un fichier _Departements.geojson_ trouvable sur https://github.com/gregoiredavid/france-geojson, et un clic sur un des départements donne une coloration de cette carte, où la couleur de chaque département est déperminée par le temps de trajet entre sa capitale et la capitale du département sélectionné (par capitale on entend ici la ville la plus peuplée).
