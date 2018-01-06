@@ -16,7 +16,8 @@ Nous avons réfléchi à plusieurs solutions de visualisation, mais il nous est 
 Nous avons enfin écrit une première version d'article pour motiver ce travail et fournir des références sur des travaux antérieurs s'en approchant. Nous avons eu la surprise de trouver une visualisation tres similaire à celle pensée ici, mais datant d'il y a 130 ans.
 
 
-Notre rendu préliminaire à la fin de cette étape:
+Notre rendu préliminaire à la fin de cette étape: 
+
 
 
 
