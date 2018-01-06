@@ -49,3 +49,4 @@ Il a enfin été choisi d'inclure une visualisation des temps de trajets moyens,
 
 L'ajout de cette donnée, d'un troisième bouton et d'une troisième carte nous donne alors le rendu final de cette visualisation:
 
+[[https://github.com/LesMatheuxVisualisent/DataVizProjet/blob/master/ImageProjet10_01.png]]
