@@ -52,3 +52,5 @@ L'ajout de cette donnée, d'un troisième bouton et d'une troisième carte nous 
 [[https://github.com/LesMatheuxVisualisent/DataVizProjet/blob/master/ImageProjet10_01.png]]
 
 [[https://github.com/LesMatheuxVisualisent/DataVizProjet/blob/master/ImageProjet10_01_Bis.png]]
+
+[[https://github.com/LesMatheuxVisualisent/DataVizProjet/blob/master/ImageProjet10_01_Ter.png]]
