@@ -22,6 +22,9 @@ Notre rendu préliminaire à la fin de cette étape:
 [[https://github.com/LesMatheuxVisualisent/DataVizProjet/blob/master/DessinsDataViz.pdf]]
 
 
+Ainsi que notre article préliminaire pour la présentation de ce projet :
+
+
 **1/12 - 15/12** : En discutant avec les professeurs nous avons fini par développer, pour des raisons de faisabilité, une version simplifiée de la visualisation. Une telle version même simplifiée nécessitant quand même beaucoup de travail, elle est par la suite devenue notre projet principal. Cette version est la suivante: On affiche une carte de france métropolotaine avec un découpage par département au moyen d'un fichier _Departements.geojson_ trouvable sur https://github.com/gregoiredavid/france-geojson, et un clic sur un des départements donne une coloration de cette carte, où la couleur de chaque département est déperminée par le temps de trajet entre sa capitale et la capitale du département sélectionné (par capitale on entend ici la ville la plus peuplée).
 
 En nous basant sur les données json (réparties sur 9 fichiers) des temps de trajet entre les 30 plus grandes villes de France, nous avons développé un script D3 préliminaire de cette carte de France: La visualisation présente la carte avec une coloration de 26 départements possible, avec une interaction modifiant la coloration selon le département cliqué, ainsi que les informations de base de chaque département qui apparraissent dans une bulle lors du survol du département avec le pointeur.
@@ -31,3 +34,4 @@ A la fin de cette étape nous obtenons une visualisation de la forme :
 
 [[https://github.com/LesMatheuxVisualisent/DataVizProjet/blob/master/ImageProjet15_12.png]]
 
+**16/12 - 31/12** : 
