@@ -16,13 +16,15 @@ Nous avons réfléchi à plusieurs solutions de visualisation, mais il nous est 
 Nous avons enfin écrit une première version d'article pour motiver ce travail et fournir des références sur des travaux antérieurs s'en approchant. Nous avons eu la surprise de trouver une visualisation tres similaire à celle pensée ici, mais datant d'il y a 130 ans.
 
 
-Notre rendu préliminaire à la fin de cette étape: 
+Notre layout préliminaire à la fin de cette étape: 
 
 
 [[https://github.com/LesMatheuxVisualisent/DataVizProjet/blob/master/DessinsDataViz.pdf]]
 
 
 Ainsi que notre article préliminaire pour la présentation de ce projet :
+
+[[https://github.com/LesMatheuxVisualisent/DataVizProjet/blob/master/DataVizXianJBElia.pdf]]
 
 
 **1/12 - 15/12** : En discutant avec les professeurs nous avons fini par développer, pour des raisons de faisabilité, une version simplifiée de la visualisation. Une telle version même simplifiée nécessitant quand même beaucoup de travail, elle est par la suite devenue notre projet principal. Cette version est la suivante: On affiche une carte de france métropolotaine avec un découpage par département au moyen d'un fichier _Departements.geojson_ trouvable sur https://github.com/gregoiredavid/france-geojson, et un clic sur un des départements donne une coloration de cette carte, où la couleur de chaque département est déperminée par le temps de trajet entre sa capitale et la capitale du département sélectionné (par capitale on entend ici la ville la plus peuplée).
