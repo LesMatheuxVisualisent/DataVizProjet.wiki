@@ -39,4 +39,4 @@ A la fin de cette étape nous obtenons une visualisation de la forme :
 **16/12 - 31/12** : 
 
 
-**01/01 - 08/01** : Nous nous sommes concentré sur l'élaboration de la vue synthétique qui vient compléter la vue interactive de la visualisation. Il a d'abord fallu rééditer le ficher de données json en incluant, pour chaque département, la moyenne des temps de trajet en partant de chacun des autres département, ce qui fut fait avec un petit script Python 
+**01/01 - 08/01** : Nous nous sommes concentré sur l'élaboration de la vue synthétique qui vient compléter la vue interactive de la visualisation. Il a d'abord fallu rééditer le ficher de données json en incluant, pour chaque département, la moyenne des temps de trajet en partant de chacun des autres département, ce qui fut fait avec un petit script Python https://github.com/LesMatheuxVisualisent/DataVizProjet/blob/master/AjoutMoyennes.py , auinsi qu'un autre script permettant d'afficher ces temps moyens dans un format lisible par un humain 
