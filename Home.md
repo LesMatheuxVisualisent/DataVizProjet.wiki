@@ -60,3 +60,10 @@ L'ajout de cette donnée, d'un troisième bouton et d'une troisième carte nous 
 [[https://github.com/LesMatheuxVisualisent/DataVizProjet/blob/master/ImageProjet10_01_Bis.png]]
 
 [[https://github.com/LesMatheuxVisualisent/DataVizProjet/blob/master/ImageProjet10_01_Ter.png]]
+
+
+Visualisations principales sur lesquelles nous nous sommes appuyés:
+
+http://bl.ocks.org/d3noob/5d621a60e2d1d02086bf
+
+http://www.datavis.fr/index.php?page=map-population
